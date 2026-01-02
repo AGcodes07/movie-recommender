@@ -1,0 +1,13 @@
+{
+  "name": "movie-recommender",
+  "version": "1.0.0",
+  "description": "AI-powered movie recommendation engine based on mood and preferences",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": ["movies", "recommendations", "mood", "node.js"],
+  "author": "Aadhyaa Gauli",
+  "license": "ISC"
+}
